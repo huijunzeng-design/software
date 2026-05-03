@@ -56,6 +56,9 @@
 | [OpenHands/OpenHands](https://github.com/OpenHands/OpenHands) | AI 驱动开发平台 | ⭐72k |
 | [google-gemini/gemini-cli](https://github.com/google-gemini/gemini-cli) | Gemini 终端 AI 助手 | ⭐102k |
 | [agno-agi/agno](https://github.com/agno-agi/agno) | AI Agent 生产级运行 | ⭐39k |
+| [safishamsi/graphify](https://github.com/safishamsi/graphify) | 代码/SQL/文档转知识图谱，AI 编码助手 skill | ⭐41k |
+| [nexu-io/open-design](https://github.com/nexu-io/open-design) | 本地优先的开源 Claude Design 替代，19 个设计技能 | ⭐16.9k |
+| [alchaincyf/nuwa-skill](https://github.com/alchaincyf/nuwa-skill) | 女娲.skill — 蒸馏任何人的思维方式 | ⭐16.9k |
 
 ## 学习资源
 
@@ -72,4 +75,4 @@
 
 ---
 
-> 持续更新中... 最后更新: 2026-05-02
+> 持续更新中... 最后更新: 2026-05-03
